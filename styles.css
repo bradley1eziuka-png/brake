@@ -246,7 +246,7 @@ h1, .section-head h2, .commercial-copy h2, .contact-intro h2, .hero-badge, .rati
   margin-bottom: 20px;
   text-shadow: 0 2px 30px rgba(0,0,0,.2);
 }
-.hero-copy h1 .hl { color: var(--orange); }
+.hero-copy h1 .hl { color: var(--orange); display: block; white-space: nowrap; }
 .hero-sub {
   font-size: clamp(1.05rem, 1.6vw, 1.24rem);
   color: var(--on-dark-muted);
